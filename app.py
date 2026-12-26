@@ -36,6 +36,7 @@ def charger(fichier):
 st.set_page_config(page_title="Assistant de nettoyage de données", page_icon="🧹", layout="wide")
 st.title("🧹 Assistant de nettoyage de données")
 st.caption("Valeurs manquantes, doublons, formats, orthographe et valeurs aberrantes.")
+st.warning("Démo publique : ne déposez pas de données personnelles ou sensibles.")
 
 with st.sidebar:
     st.header("Correction par l'IA")
