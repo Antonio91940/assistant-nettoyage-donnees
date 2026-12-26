@@ -1,0 +1,8 @@
+id_client;nom;ville;age;date_inscription;email;montant
+001;Alice Martin;Paris;34;12/03/2025;alice@Exemple.FR;120,50
+002;Bruno Petit;paris;;25/04/2025;bruno@exemple.fr;99
+003;Chloé Roux;Pariis;29;2025-05-02;chloe@exemple;110
+003;Chloé Roux;Pariis;29;2025-05-02;chloe@exemple;110
+004;David Noël;Lyon;250;05/06/2025;david@exemple.fr;5000
+005;Emma Blanc;Lyon;41;18/07/2025;;105
+006;Farid Amar;N/A;38;19/08/2025;farid@exemple.fr;101

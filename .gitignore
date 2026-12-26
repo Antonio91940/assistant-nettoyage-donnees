@@ -1,0 +1,7 @@
+*.docx
+__pycache__/
+*_nettoye.*
+*_journal.csv
+*_rapport.md
+.env
+.streamlit/secrets.toml
