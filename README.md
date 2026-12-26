@@ -1,5 +1,7 @@
 # Assistant de nettoyage de données
 
+[**Tester la démo en ligne**](https://assistant-nettoyage-donnees-rvkcz6hfujhmmfp6pxobsy.streamlit.app/)
+
 Application Python qui détecte et corrige les erreurs d'un fichier CSV ou Excel, et garde la trace de chaque modification.
 
 ## Fonctionnalités
